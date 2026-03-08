@@ -2,7 +2,8 @@ my_world
 
 description:
     A Sandbox type game wheere you can create your own maps.
-    The default save file is map.legend if no file is specified in argument when launching the program
+    The default save file is map.legend if no file is specified in argument when launching the program.
+    Available textures can be edited by adding or removing texture in the 'images' directory.
     Made in CSFML 2.6.
 
 buttons:
